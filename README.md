@@ -1,19 +1,17 @@
 <h1 align="center">Hi 👋, I'm Aiden</h1>
 <h3 align="center">Highschool Student, JuniperoSerraHS</h3>
 
-- 🔭 I’m currently working on [Swift Project dealing with Widgetes](https://github.com/WestSen2/LyricWidget)
-
-- 🌱 I’m currently learning **APCS course, Swift, Py**
+- 🌱 I’m currently learning **APCS course, Swift, Py, Java**
 
 - 👯 I’m looking to collaborate on **Anything!**
 
 - 👨‍💻 All of my projects are available at [https://github.com/WestSen2](https://github.com/WestSen2)
 
-- 💬 Ask me about **Anything**
+- 💬 Ask me about **Music!**
 
 - 📫 How to reach me **adiamonda969@gmail.com**
 
-- ⚡ Fun fact **Gamerholic**
+- ⚡ Fun fact **Gamerholic, Music Head**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
