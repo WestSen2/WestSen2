@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Aiden</h1>
+<h1 align="center">Hi, I'm Aiden</h1>
 <h3 align="center">Highschool Student, JuniperoSerraHS</h3>
 
 - 🌱 I’m currently learning **APCS course, Swift, Py, Java**
@@ -9,9 +9,9 @@
 
 - 💬 Ask me about **Music!**
 
-- 📫 How to reach me **adiamonda969@gmail.com**
+- 📫 How to reach me **liuaiden969@gmail.com**
 
-- ⚡ Fun fact **Gamerholic, Music Head**
+- ⚡ Fun fact **Music Head, Enjoy Video games**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
